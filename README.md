@@ -71,3 +71,46 @@ Independent Full-Stack Software Developer
 GitHub: https://github.com/dorin0301
 
 Interests: Software Engineering, Artificial Intelligence, SaaS, Automation and Cybersecurity.
+
+
+---
+
+## Platform Screenshots
+
+### Mobile Website
+
+<p align="center">
+  <img src="./mobile-home.webp.png" width="30%" />
+  <img src="./mobile-services.webp.png" width="30%" />
+  <img src="./mobile-fleet.webp.png" width="30%" />
+</p>
+
+### Booking System
+
+<p align="center">
+  <img src="./mobile-booking.webp.png" width="40%" />
+  <img src="./mobile-booking-details.webp.png" width="40%" />
+</p>
+
+### CRM & Administration
+
+<p align="center">
+  <img src="./crm-dashboard.webp.png" width="30%" />
+  <img src="./crm-bookings.webp.png" width="30%" />
+  <img src="./crm-customers.webp.png" width="30%" />
+</p>
+
+### Pricing & Content Management
+
+<p align="center">
+  <img src="./crm-pricing.webp.png" width="40%" />
+  <img src="./crm-content.webp.png" width="40%" />
+</p>
+
+---
+
+### Live Project
+
+[Visit NCC LUXURY](https://ncc-luxury.it/)
+
+**Commercial Preview — Proprietary Software**
